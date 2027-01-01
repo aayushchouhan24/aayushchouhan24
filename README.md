@@ -2,10 +2,13 @@
     src="https://capsule-render.vercel.app/api?type=wave&height=300&color=0:8871e5,100:b678c4&text=I'm%20Aayush&reversal=true&fontColor=0&stroke=b9a2ff&desc=Chouhan&descAlign=64&descSize=40&descAlignY=60&fontAlign=47&fontAlignY=43&animation=twinkling&textBg=false"
     width="100%" />
 
-<h2 align="left">
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30"  />
-  Hello, tech enthusiast here! I'm all about coding, 3D graphics, and innovation. Let's dive into the digital realm together! 🚀
-</h2>
+<h1 align="left">Aayush Chouhan</h1>
+
+Creative developer and software developer from India. Author of [Shery.js](https://github.com/sheryianscodingschool/sheryjs) and on the core team of Sheryians Coding School. I build 3D web, AI tools and hardware.
+
+My portfolio is a block world you can walk through: **[aayushchouhan.in](https://aayushchouhan.in)**
+
+[About Aayush Chouhan](https://aayushchouhan.in/about) · [Projects](https://aayushchouhan.in/projects) · [LinkedIn](https://www.linkedin.com/in/aayushchouhan24/) · [X](https://x.com/aayushchouhan24) · [Instagram](https://www.instagram.com/aayushchouhan_24/) · [npm](https://www.npmjs.com/~aayushchouhan24)
 
 <div align="center">
   <img
@@ -124,7 +127,7 @@
 [![youtube logo](https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge)](https://youtube.com/@aayushchouhan24)
 [![instagram logo](https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge)](https://instagram.com/aayushchouhan_24?utm_source=qr&igshid=MzNlNGNkZWQ4Mg%3D%3D)
 [![discord logo](https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge)](https://discord.com/users/542424022764355587)
-[![gmail logo](https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge)](aayushchouhan24@gmail.com)
+[![gmail logo](https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge)](mailto:aayushchouhan24@gmail.com)
 [![linkedin logo](https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge)](https://www.linkedin.com/in/aayushchouhan24)
 [![telegram logo](https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge)](https://t.me/aayushchouhan24)
 [![twitter logo](https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge)](https://twitter.com/Aayushchouhan24)
